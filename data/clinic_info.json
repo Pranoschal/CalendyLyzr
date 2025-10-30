@@ -1,0 +1,70 @@
+{
+  "clinic_details": [
+    {
+      "question": "Where is the clinic located?",
+      "answer": "HealthCare Plus Clinic is located at 123 Medical Center Drive, Suite 100, New York, NY 10001."
+    },
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We are open Monday through Friday, 9:00 AM to 5:00 PM. We are closed on weekends and holidays. Lunch break is from 12:00 PM to 1:00 PM."
+    },
+    {
+      "question": "Is there parking available?",
+      "answer": "Yes, we have a dedicated parking lot with 50 spaces. Parking is free for all patients. We also have street parking available nearby."
+    },
+    {
+      "question": "How do I get directions to the clinic?",
+      "answer": "You can use Google Maps or Apple Maps to navigate to 123 Medical Center Drive, Suite 100, New York, NY 10001. We are located near the subway station for easy access."
+    }
+  ],
+  "insurance_billing": [
+    {
+      "question": "What insurance do you accept?",
+      "answer": "We accept most major insurance providers including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. We also accept self-pay patients."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept cash, credit cards (Visa, Mastercard, American Express), and insurance billing. We also offer payment plans for larger procedures."
+    },
+    {
+      "question": "Do you offer payment plans?",
+      "answer": "Yes, we offer flexible payment plans for procedures and treatments. Please contact our billing department at +1-555-123-4567 ext. 2 for more information."
+    },
+    {
+      "question": "What is your billing policy?",
+      "answer": "We bill insurance companies directly when possible. You are responsible for any copays, deductibles, and coinsurance amounts. Invoices are sent within 5 business days of your visit."
+    }
+  ],
+  "visit_preparation": [
+    {
+      "question": "What should I bring to my appointment?",
+      "answer": "Please bring your insurance card, photo ID, and any relevant medical records. For first-time patients, please arrive 15 minutes early to complete intake forms."
+    },
+    {
+      "question": "What documents do I need for my first visit?",
+      "answer": "Please bring your insurance card, photo ID, and a list of current medications. If you have previous medical records from other providers, please bring those as well."
+    },
+    {
+      "question": "How should I prepare for my appointment?",
+      "answer": "Please eat a light meal before your appointment and avoid caffeine if possible. Wear comfortable, loose-fitting clothing. If you're having blood work done, you may need to fast - we'll let you know when scheduling."
+    }
+  ],
+  "policies": [
+    {
+      "question": "What is your cancellation policy?",
+      "answer": "We require 24 hours notice for cancellations. Cancellations made with less than 24 hours notice may incur a $50 cancellation fee. No-shows will be charged the full appointment fee."
+    },
+    {
+      "question": "What if I'm late for my appointment?",
+      "answer": "Please arrive 10-15 minutes early. If you're more than 15 minutes late, we may need to reschedule your appointment to ensure quality care."
+    },
+    {
+      "question": "Do you have a late arrival policy?",
+      "answer": "Yes, we ask that patients arrive at least 10 minutes before their scheduled appointment time. Arriving more than 15 minutes late may result in rescheduling."
+    },
+    {
+      "question": "What is your COVID-19 protocol?",
+      "answer": "We follow CDC guidelines for infection control. Patients with symptoms of illness should reschedule their appointments. Masks are optional but available upon request."
+    }
+  ]
+}
